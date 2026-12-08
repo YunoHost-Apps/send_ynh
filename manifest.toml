@@ -7,7 +7,7 @@ name = "Send"
 description.en = "File sharing which allows to send encrypted files"
 description.fr = "Partage de fichiers qui permet d'envoyer des fichiers chiffrés"
 
-version = "3.5.1~ynh1"
+version = "3.5.2~ynh1"
 
 maintainers = []
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/timvisee/send/archive/refs/tags/v3.5.1.tar.gz"
-        sha256 = "960f8a7b9f729ecf06382f990e2a0e90c7a1eb60e91b06253b2de098f0f4af42"
+        url = "https://github.com/timvisee/send/archive/refs/tags/v3.5.2.tar.gz"
+        sha256 = "6911598dea129d2be2958ed9ac79d3e84a9b3cc0dd0b19750036fe248033e666"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.ports]
